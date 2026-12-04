@@ -3,136 +3,145 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/example-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/example-light.svg">
-  <img src="assets/example-dark.svg" alt="Example hero banner made from this prompt: ASCII portrait on the left, animated terminal profile on the right" width="100%">
+  <img src="assets/example-dark.svg" alt="Bu prompt'la yapılmış örnek hero banner: solda ASCII portre, sağda animasyonlu terminal profili" width="100%">
 </picture>
 
-<sub>↑ example output of the prompt below — pure SVG, SMIL animations, placeholder identity. It switches with your GitHub theme.</sub>
+<sub>↑ aşağıdaki prompt'un örnek çıktısı — saf SVG, SMIL animasyonları, yer tutucu kimlik. GitHub temana göre değişir.</sub>
 
 # SVG Hero Banner — Master Prompt
 
-**One prompt → a premium, fully animated GitHub profile header in pure SVG.**
-No JavaScript, no images, no build step. Dark + light versions.
+**Tek prompt → saf SVG ile premium, tamamen animasyonlu bir GitHub profil başlığı.**
+JavaScript yok, görsel yok, build adımı yok. Koyu + açık sürüm.
 
-![pure svg](https://img.shields.io/badge/pure-SVG-7C3AED?style=flat-square&labelColor=030712)
-![smil](https://img.shields.io/badge/animations-SMIL-22D3EE?style=flat-square&labelColor=030712)
-![no js](https://img.shields.io/badge/JavaScript-none-10B981?style=flat-square&labelColor=030712)
-![themes](https://img.shields.io/badge/themes-dark%20%2B%20light-94A3B8?style=flat-square&labelColor=030712)
+![saf svg](https://img.shields.io/badge/saf-SVG-7C3AED?style=flat-square&labelColor=030712)
+![smil](https://img.shields.io/badge/animasyon-SMIL-22D3EE?style=flat-square&labelColor=030712)
+![js yok](https://img.shields.io/badge/JavaScript-yok-10B981?style=flat-square&labelColor=030712)
+![temalar](https://img.shields.io/badge/tema-koyu%20%2B%20a%C3%A7%C4%B1k-94A3B8?style=flat-square&labelColor=030712)
 
-[How to use](#-how-to-use) · [Embed](#-embed-it-in-your-profile) · [Customize](#-customize) · [GitHub tips](#-github-tips) · [The prompt](#-the-prompt) · [Türkçe](#-türkçe)
+[Nasıl kullanılır](#-nasıl-kullanılır) · [Profile ekle](#-profiline-ekle) · [Özelleştir](#-özelleştir) · [GitHub ipuçları](#-github-ipuçları) · [Prompt](#-prompt)
+
+🇹🇷 **Türkçe** · 🇬🇧 [English](README.en.md)
 
 </div>
 
 ---
 
-## ✨ What you get
+## ✨ Neler elde edersin
 
 | | |
 | --- | --- |
-| **Left** | ASCII portrait that reveals line by line, floats, and shifts through a gradient |
-| **Right** | Terminal window: greeting, your name, typing role carousel, info rows, glowing skill pills, social links |
-| **Background** | Drifting radial glows, noise, particles, scanline, glass reflection, border shimmer |
-| **Output** | `dark.svg` + `light.svg` with identical layout, palettes tuned for GitHub's themes |
+| **Sol** | Satır satır beliren, hafifçe süzülen ve renk geçişi değişen bir ASCII portre |
+| **Sağ** | Terminal penceresi: selamlama, adın, yazılarak değişen rol listesi, bilgi satırları, parlayan yetenek etiketleri, sosyal linkler |
+| **Arka plan** | Kayan radyal parıltılar, gren (noise), parçacıklar, tarama çizgisi, cam yansıması, kenar parıltısı |
+| **Çıktı** | Aynı düzende `dark.svg` + `light.svg`; paletler GitHub temalarına göre ayarlı |
 
-## 🚀 How to use
+## 🚀 Nasıl kullanılır
 
-1. Copy [the prompt](#-the-prompt) into your AI coding assistant (Claude, ChatGPT, Cursor, …).
-2. Replace the placeholders with your own details — or ask the assistant to interview you first.
-3. Save the two files it returns as `dark.svg` and `light.svg`, open them in a browser and iterate
-   ("slower typing", "fewer particles", "my palette") until it feels right.
+1. [Prompt'u](#-prompt) yapay zekâ kod asistanına kopyala (Claude, ChatGPT, Cursor, …).
+2. Yer tutucuları kendi bilgilerinle değiştir — ya da önce asistandan sana sorular sormasını iste.
+3. Döndürdüğü iki dosyayı `dark.svg` ve `light.svg` olarak kaydet, tarayıcıda aç ve içine sinene
+   kadar düzelttir ("daha yavaş yazsın", "daha az parçacık", "benim renklerim").
 
-> Tip: ask for the output as **files**, not pasted into chat — long SVGs get truncated in chat replies.
+> İpucu: çıktıyı sohbete yapıştırılmış metin olarak değil **dosya** olarak iste — uzun SVG'ler
+> sohbet cevaplarında kesilir.
 
-## 🧩 Embed it in your profile
+Prompt'un iki sürümü var: aşağıdaki **Türkçe** sürüm ve [README.en.md](README.en.md) içindeki
+orijinal **İngilizce** sürüm. İkisi de aynı tasarımı tarif ediyor; asistanın hangisinde daha iyi
+sonuç veriyorsa onu kullan.
 
-Put both files in your profile repo (`<your-username>/<your-username>`) and add this to its `README.md`:
+## 🧩 Profiline ekle
+
+İki dosyayı profil repona (`<kullanıcı-adın>/<kullanıcı-adın>`) koy ve o reponun `README.md`
+dosyasına şunu ekle:
 
 ```html
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="light.svg">
-  <img src="dark.svg" alt="Your name — your role" width="100%">
+  <img src="dark.svg" alt="Adın — rolün" width="100%">
 </picture>
 ```
 
-GitHub picks the file that matches the visitor's theme.
+GitHub, ziyaretçinin temasına uyan dosyayı seçer.
 
-## 🎨 Customize
+## 🎨 Özelleştir
 
-| Placeholder in the prompt | Replace with |
+| Prompt'taki yer tutucu | Ne ile değiştir |
 | --- | --- |
-| `{NAME}` / "I'm {NAME}" | your name or handle |
-| role list (*Frontend Engineer*, …) | 3–5 short phrases; they type one after another |
-| Location · Education · Current Focus · Portfolio · Email | your details — or drop the ones you don't want public |
-| skill pills | 6–12 tools you actually use |
-| social icons | your links |
-| accent gradient | three hex colors; keep good contrast on both themes |
+| `{AD}` / "Ben {AD}" | adın ya da kullanıcı adın |
+| rol listesi (*Frontend Engineer*, …) | 3–5 kısa ifade; arka arkaya yazılırlar |
+| Konum · Eğitim · Şu anki odak · Portfolyo · E-posta | kendi bilgilerin — ya da herkese açık olmasını istemediklerini çıkar |
+| yetenek etiketleri | gerçekten kullandığın 6–12 araç |
+| sosyal ikonlar | kendi linklerin |
+| vurgu renk geçişi | üç hex renk; iki temada da kontrastı iyi tut |
 
-## 🧰 GitHub tips
+## 🧰 GitHub ipuçları
 
-- **SVG in a README is shown as an image.** Animations play, but there is **no interaction**: hover
-  effects and links inside the SVG won't work. Put clickable links in Markdown below the banner.
-- **No external fonts** load inside an SVG image. Use system font stacks
+- **README'deki SVG resim olarak gösterilir.** Animasyonlar oynar ama **etkileşim yoktur**: SVG
+  içindeki hover efektleri ve linkler çalışmaz. Tıklanabilir linkleri banner'ın altına Markdown
+  olarak koy.
+- SVG resmi içinde **harici font yüklenmez.** Sistem font yığınlarını kullan
   (`ui-monospace, Consolas, …`, `-apple-system, Segoe UI, …`).
-- **No scripts.** Everything must be SVG/SMIL (or CSS) animation — exactly what the prompt asks for.
-- **Keep it light.** The example here is ~35 KB per theme; very large SVGs load slowly on profile pages.
-- **Privacy:** an e-mail or city in the banner is public and easy to scrape. Use a contact page or
-  leave those rows out.
+- **Script yok.** Her şey SVG/SMIL (ya da CSS) animasyonu olmalı — prompt'un istediği de tam olarak bu.
+- **Hafif tut.** Buradaki örnek tema başına ~35 KB; çok büyük SVG'ler profil sayfasında yavaş yüklenir.
+- **Gizlilik:** banner'daki e-posta ya da şehir herkese açıktır ve kolayca toplanır. Bir iletişim
+  sayfası kullan ya da o satırları çıkar.
 
-## 📜 The prompt
+## 📜 Prompt
 
 ```text
 Master prompt
-Create a premium GitHub Profile README hero banner entirely in pure SVG.
-The output MUST be responsive, optimized for GitHub, and look exactly like a high-end
-developer profile.
+Tamamen saf SVG ile premium bir GitHub Profil README hero banner'ı oluştur.
+Çıktı responsive OLMALI, GitHub için optimize edilmeli ve tam olarak üst düzey bir
+geliştirici profili gibi görünmeli.
 ========================
-GENERAL LAYOUT
+GENEL DÜZEN
 ========================
-Canvas:
+Tuval:
 - 1180 × 610
-- Rounded corners
-- Modern spacing
-- Perfect alignment
-Split into two sections.
-LEFT SIDE
-Occupies around 38%.
-Contains:
-• Large animated ASCII portrait.
-The ASCII should:
-- reveal line-by-line
-- have typing animation
-- include scanline effect
-- glowing gradient
-- cursor blink
-- cyber terminal feeling
-ASCII uses gradient colors instead of plain text.
-Gradient slowly shifts between colors.
-ASCII should slightly float.
-RIGHT SIDE
-Professional terminal window.
-Include:
-Greeting
-Hi 👋
-I'm {NAME}
-Animated typing text
-Example:
+- Yuvarlatılmış köşeler
+- Modern boşluklar
+- Kusursuz hizalama
+İki bölüme ayır.
+SOL TARAF
+Yaklaşık %38 yer kaplar.
+İçerir:
+• Büyük, animasyonlu bir ASCII portre.
+ASCII şunları yapmalı:
+- satır satır belirmeli
+- yazma animasyonu olmalı
+- tarama çizgisi (scanline) efekti içermeli
+- parlayan renk geçişi
+- yanıp sönen imleç
+- siber terminal hissi
+ASCII düz metin yerine renk geçişli (gradient) renkler kullanır.
+Renk geçişi renkler arasında yavaşça kayar.
+ASCII hafifçe süzülmeli.
+SAĞ TARAF
+Profesyonel bir terminal penceresi.
+İçersin:
+Selamlama
+Merhaba 👋
+Ben {AD}
+Animasyonlu yazı
+Örnek:
 Frontend Engineer
 Full Stack Developer
 Open Source Contributor
 UI Engineer
 AI Enthusiast
-Each phrase types character-by-character.
-Below that:
-Location
-Education
-Current Focus
-Portfolio
-Email
-Each item reveals sequentially.
-Then:
-Skills section
-Display glowing pills.
-Examples
+Her ifade karakter karakter yazılır.
+Bunun altında:
+Konum
+Eğitim
+Şu anki odak
+Portfolyo
+E-posta
+Her öğe sırayla belirir.
+Sonra:
+Yetenekler bölümü
+Parlayan etiketler (pill) göster.
+Örnekler
 React
 Next.js
 Node.js
@@ -144,107 +153,107 @@ Postgres
 AWS
 Git
 Figma
-Hover effect:
-pill slightly enlarges
-glow increases
-Bottom:
-Social icons
+Hover efekti:
+etiket hafifçe büyür
+parıltı artar
+Alt kısım:
+Sosyal ikonlar
 GitHub
 LinkedIn
 Twitter
-Portfolio
-Minimal glowing icons.
+Portfolyo
+Minimal, parlayan ikonlar.
 ========================
-ANIMATIONS
+ANİMASYONLAR
 ========================
-Everything must animate.
+Her şey animasyonlu olmalı.
 ASCII
-Reveal line-by-line
-Gradient moves continuously
-Typing cursor blinks
+Satır satır belirme
+Renk geçişi sürekli hareket eder
+Yazma imleci yanıp söner
 Terminal
-Typing animation
-Sequential reveal
-Cursor blinking
-Background
-Floating radial gradients
-Noise texture
-Moving scanline
-Tiny animated particles
-Glass reflection
-Border shimmer
-Subtle floating glow
-Nothing should feel static.
+Yazma animasyonu
+Sıralı belirme
+Yanıp sönen imleç
+Arka plan
+Süzülen radyal renk geçişleri
+Gren (noise) dokusu
+Hareket eden tarama çizgisi
+Küçük animasyonlu parçacıklar
+Cam yansıması
+Kenar parıltısı
+Hafif süzülen parıltı
+Hiçbir şey durağan hissettirmemeli.
 ========================
-VISUAL STYLE
+GÖRSEL STİL
 ========================
 Glassmorphism
-Background blur
-Soft reflections
-Rounded corners
-Thin glowing borders
-Modern premium UI
-Depth using shadows
-No flat colors.
-Everything should feel like Apple + Linear + Vercel.
+Arka plan bulanıklığı
+Yumuşak yansımalar
+Yuvarlatılmış köşeler
+İnce, parlayan kenarlıklar
+Modern premium arayüz
+Gölgelerle derinlik
+Düz renk yok.
+Her şey Apple + Linear + Vercel gibi hissettirmeli.
 ========================
-DARK MODE
+KOYU MOD
 ========================
-Background
+Arka plan
 #030712
-Panels
+Paneller
 #0F172A
-Border
+Kenarlık
 rgba(255,255,255,.08)
-Text
+Metin
 #F8FAFC
-Muted text
+Soluk metin
 #94A3B8
-Accent Gradient
+Vurgu renk geçişi
 #7C3AED
 ↓
 #22D3EE
 ↓
 #10B981
 ASCII
-Animated cyan-purple gradient.
-Glow
-cyan + violet.
-Background glow
-Blue
-Purple
-Emerald
-Very subtle.
+Animasyonlu camgöbeği-mor renk geçişi.
+Parıltı
+camgöbeği + menekşe.
+Arka plan parıltısı
+Mavi
+Mor
+Zümrüt
+Çok hafif.
 ========================
-LIGHT MODE
+AÇIK MOD
 ========================
-Background
+Arka plan
 #FFFFFF
-Panels
+Paneller
 #F8FAFC
-Border
+Kenarlık
 rgba(15,23,42,.08)
-Primary text
+Birincil metin
 #0F172A
-Secondary text
+İkincil metin
 #475569
-Accent Gradient
+Vurgu renk geçişi
 #2563EB
 ↓
 #06B6D4
 ↓
 #10B981
 ASCII
-Blue → Cyan gradient.
-Glow should be softer than dark mode.
-Background
-Very subtle radial gradients.
-Soft shadows.
-Glass effect remains.
+Mavi → Camgöbeği renk geçişi.
+Parıltı koyu moddan daha yumuşak olmalı.
+Arka plan
+Çok hafif radyal renk geçişleri.
+Yumuşak gölgeler.
+Cam efekti korunur.
 ========================
-SVG REQUIREMENTS
+SVG GEREKSİNİMLERİ
 ========================
-Use ONLY
+SADECE şunları kullan:
 linearGradient
 radialGradient
 filter
@@ -253,65 +262,48 @@ clipPath
 animate
 animateTransform
 animateMotion
-No JavaScript.
-Everything must be SMIL animations.
-GitHub compatible.
+JavaScript yok.
+Her şey SMIL animasyonu olmalı.
+GitHub uyumlu.
 ========================
-MICRO ANIMATIONS
+MİKRO ANİMASYONLAR
 ========================
-✔ Border shimmer
-✔ Gradient movement
-✔ Floating particles
-✔ Typing cursor
-✔ Scanline sweep
-✔ Glow pulse
-✔ Sequential reveal
-✔ Floating ASCII
-✔ Animated gradients
-✔ Noise overlay
-✔ Glass reflections
+✔ Kenar parıltısı
+✔ Renk geçişi hareketi
+✔ Süzülen parçacıklar
+✔ Yazma imleci
+✔ Tarama çizgisi geçişi
+✔ Parıltı nabzı
+✔ Sıralı belirme
+✔ Süzülen ASCII
+✔ Animasyonlu renk geçişleri
+✔ Gren katmanı
+✔ Cam yansımaları
 ========================
-QUALITY
+KALİTE
 ========================
-The SVG should look like a $500 GitHub profile header.
-Extremely polished.
+SVG, 500 dolarlık bir GitHub profil başlığı gibi görünmeli.
+Son derece cilalı.
 Minimal.
-Elegant.
+Zarif.
 Modern.
 Premium.
-Pixel-perfect.
-No cartoon style.
-No unnecessary colors.
-Everything should feel like GitHub + Vercel + Linear + Apple Design.
-Generate TWO separate SVG files:
+Piksel piksel kusursuz.
+Çizgi film stili yok.
+Gereksiz renk yok.
+Her şey GitHub + Vercel + Linear + Apple Design gibi hissettirmeli.
+İKİ ayrı SVG dosyası üret:
 1. dark.svg
 2. light.svg
-Both should have identical layout and animations while only changing the color palette to suit
-dark and light GitHub themes.
+İkisi de aynı düzen ve animasyonlara sahip olmalı; sadece renk paleti koyu ve açık GitHub
+temalarına uyacak şekilde değişmeli.
 ```
 
 <details>
-<summary><b>How the example banner was made</b></summary>
+<summary><b>Örnek banner nasıl yapıldı</b></summary>
 
-`assets/example-dark.svg` and `assets/example-light.svg` were built by following the prompt's
-spec (layout, palettes, SMIL-only animations) with placeholder details. The script that writes
-them is in [`tools/generate_example.py`](tools/generate_example.py) — run
-`python tools/generate_example.py` from the repo root to regenerate.
-</details>
-
----
-
-## 🇹🇷 Türkçe
-
-<details>
-<summary>Özeti aç</summary>
-
-Bu repo, GitHub profilin için **tamamen SVG ile, JavaScript'siz, animasyonlu** bir başlık (hero
-banner) ürettiren bir **master prompt** içeriyor. Prompt'u yapay zekâ asistanına yapıştır, yer
-tutucuları kendi bilgilerinle değiştir, çıkan `dark.svg` ve `light.svg` dosyalarını profil
-repona koy ve yukarıdaki `<picture>` kodunu README'ne ekle. Üstteki banner bu prompt'tan çıkan
-örnek bir sonuçtur (isim ve bilgiler yer tutucudur).
-
-Not: SVG, README'de resim olarak gösterilir; animasyon çalışır ama içindeki linkler ve hover
-efektleri çalışmaz. Banner'a e-posta ya da şehir yazarsan herkese açık olur.
+`assets/example-dark.svg` ve `assets/example-light.svg`, prompt'un tarifi (düzen, paletler,
+sadece SMIL animasyonları) yer tutucu bilgilerle uygulanarak oluşturuldu. Onları yazan script
+[`tools/generate_example.py`](tools/generate_example.py) içinde — yeniden üretmek için repo
+kökünde `python tools/generate_example.py` çalıştır.
 </details>
