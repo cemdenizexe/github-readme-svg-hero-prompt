@@ -56,7 +56,7 @@ Put both files in your profile repo (`<your-username>/<your-username>`) and add 
 
 GitHub picks the file that matches the visitor's theme.
 
-## 🎛️ Customize
+## 🎨 Customize
 
 | Placeholder in the prompt | Replace with |
 | --- | --- |
@@ -67,7 +67,7 @@ GitHub picks the file that matches the visitor's theme.
 | social icons | your links |
 | accent gradient | three hex colors; keep good contrast on both themes |
 
-## 🛠️ GitHub tips
+## 🧰 GitHub tips
 
 - **SVG in a README is shown as an image.** Animations play, but there is **no interaction**: hover
   effects and links inside the SVG won't work. Put clickable links in Markdown below the banner.
